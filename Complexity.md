@@ -11,10 +11,10 @@
 
 Действия для открытия игры с ботами
 
-[[https://cdn1.savepice.ru/uploads/2019/3/14/ad95c8eb16b4c33817443a20f31ef2c4-full.png | height = 700px]]
+[[https://cdn1.savepice.ru/uploads/2019/3/14/ad95c8eb16b4c33817443a20f31ef2c4-full.png | height = 600px]]
 
 Действия для открытия игры с друзьями
-[[https://cdn1.savepice.ru/uploads/2019/3/14/c8e623c2d16a35605434fc1ee311c3a9-full.png | height = 700px]]
+[[https://cdn1.savepice.ru/uploads/2019/3/14/c8e623c2d16a35605434fc1ee311c3a9-full.png | height = 600px]]
 
 
 Упрощения последовательности действий не требуется.
