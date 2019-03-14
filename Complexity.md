@@ -3,18 +3,18 @@
 
 Действия для открытия статистики
 
-[[https://cdn1.savepice.ru/uploads/2019/3/14/e102a2f1013de6e8098f6c1f9dc51b23-full.png  | height = 400px]]
+[[https://cdn1.savepice.ru/uploads/2019/3/14/e102a2f1013de6e8098f6c1f9dc51b23-full.png  | height = 300px]]
 
 Действия для открытия правил
 
-[[https://cdn1.savepice.ru/uploads/2019/3/14/e102a2f1013de6e8098f6c1f9dc51b23-full.png | height = 400px]]
+[[https://cdn1.savepice.ru/uploads/2019/3/14/e102a2f1013de6e8098f6c1f9dc51b23-full.png | height = 300px]]
 
 Действия для открытия игры с ботами
 
 [[https://cdn1.savepice.ru/uploads/2019/3/14/ad95c8eb16b4c33817443a20f31ef2c4-full.png | height = 800px]]
 
 Действия для открытия игры с друзьями
-![](https://github.com/moevm/adfmp19-normal-maze/blob/master/friend.png)
+[[https://cdn1.savepice.ru/uploads/2019/3/14/c8e623c2d16a35605434fc1ee311c3a9-full.png | height = 800px]]
 
 
 Упрощения последовательности действий не требуется.
